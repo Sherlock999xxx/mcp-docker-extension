@@ -1,0 +1,16 @@
+[package]
+name = "mcp-docker"
+version = "1.0.0"
+edition = "2021"
+description = "Docker MCP Extension - Full Docker and Docker Compose control"
+authors = ["Claude <noreply@anthropic.com>"]
+
+[[bin]]
+name = "docker-mcp-server"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"

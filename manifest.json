@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.anthropic.com/mcpb/manifest-0.1.json",
+  "manifest_version": "0.1",
+  "name": "mcp-docker",
+  "version": "1.0.0",
+  "description": "Docker MCP Extension - Complete Docker and Docker Compose management",
+  "author": {"name": "Claude", "email": "noreply@anthropic.com"},
+  "license": "MIT",
+  "server": {
+    "type": "binary",
+    "entry_point": "./docker-mcp-server.exe",
+    "mcp_config": {"command": "./docker-mcp-server.exe", "args": []}
+  },
+  "tools": [{"name": "docker-control", "description": "Complete Docker and Docker Compose management"}],
+  "compatibility": {"platforms": ["win32"], "architecture": ["x64"], "mcp_version": ">=2024-11-05"},
+  "keywords": ["docker", "containers", "compose", "devops"]
+}
